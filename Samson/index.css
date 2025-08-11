@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+} 
+
+
+body {
+    background-color: aqua;
+}
+
+header  {
+    background-color: red;
+    font-size: larger;
+    text-align: center;
+}
+
+
+nav  {
+    background-color: rgb(6, 6, 9);
+    padding: 6px;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.navbar a   {
+    color: rgb(233, 129, 125);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    justify-content: space-between;
+    display: center;
+    padding: 100px;
+  }
+
+h1  {
+    color: rgb(9, 0, 0);
+    margin-right: 900px;
+    font-style: italic;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
